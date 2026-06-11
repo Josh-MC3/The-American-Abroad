@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The American Abroad — Operating Manual for US Citizens Moving Overseas</title>
+<meta name="description" content="A fact-checked operating manual for US citizens moving abroad: citizenship-based taxation, FEIE vs FTC, PFIC traps, FBAR, banking, healthcare, plus deep dives on Spain, Thailand, and the Philippines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FAFAF7;
+  --paper-2:#F1F2ED;
+  --ink:#1B2A41;
+  --ink-soft:#3C4A5E;
+  --slate:#5B6B7C;
+  --line:#D8DCD4;
+  --stamp:#1E6E54;
+  --stamp-soft:#E3EFE9;
+  --caution:#B07A23;
+  --caution-soft:#F5EBD8;
+  --alert:#9C3D2E;
+  --alert-soft:#F3E2DD;
+  --link:#1D5C8F;
+  --radius:4px;
+  --maxw:880px;
+}
+[data-theme="dark"]{
+  --paper:#141C29;
+  --paper-2:#1B2536;
+  --ink:#E8EAE4;
+  --ink-soft:#C2C8CE;
+  --slate:#8C99A8;
+  --line:#2C3A4E;
+  --stamp:#4DAB8A;
+  --stamp-soft:#1C3329;
+  --caution:#D9A24E;
+  --caution-soft:#3A2E18;
+  --alert:#D07560;
+  --alert-soft:#3A221C;
+  --link:#7FB4DD;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{
+  font-family:"IBM Plex Sans",system-ui,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.65;
+  font-size:16.5px;
+}
+/* ---------- top bar ---------- */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:var(--ink);color:#F2F1EA;
+  display:flex;align-items:center;gap:14px;
+  padding:10px 18px;
+  border-bottom:3px solid var(--stamp);
+}
+[data-theme="dark"] .topbar{background:#0E141F}
+.topbar .doc-id{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.topbar .doc-title{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;letter-spacing:.05em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topbar .spacer{flex:1}
+.tb-btn{
+  background:transparent;border:1px solid rgba(242,241,234,.4);color:#F2F1EA;
+  font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.08em;
+  padding:6px 12px;border-radius:var(--radius);cursor:pointer;
+}
+.tb-btn:hover{border-color:#F2F1EA}
+.tb-btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--stamp);outline-offset:2px}
+/* ---------- layout ---------- */
+.shell{display:flex;min-height:100vh}
+nav.toc{
+  width:288px;flex:0 0 288px;
+  background:var(--paper-2);
+  border-right:1px solid var(--line);
+  padding:22px 0 60px;
+  position:sticky;top:49px;height:calc(100vh - 49px);overflow-y:auto;
+}
+nav.toc .toc-label{
+  font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--slate);padding:0 22px 10px;
+}
+nav.toc input.toc-filter{
+  display:block;width:calc(100% - 44px);margin:0 22px 14px;
+  font-family:"IBM Plex Mono",monospace;font-size:12px;
+  padding:7px 10px;border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--paper);color:var(--ink);
+}
+nav.toc a{
+  display:flex;gap:10px;align-items:baseline;
+  padding:6px 22px;color:var(--ink-soft);text-decoration:none;font-size:13.5px;line-height:1.4;
+  border-left:3px solid transparent;
+}
+nav.toc a .n{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--slate);min-width:26px}
+nav.toc a:hover{background:var(--paper);color:var(--ink)}
+nav.toc a.active{border-left-color:var(--stamp);background:var(--paper);color:var(--ink);font-weight:500}
+nav.toc .toc-sep{margin:12px 22px;border-top:1px dashed var(--line)}
+main{flex:1;min-width:0}
+.page{max-width:var(--maxw);margin:0 auto;padding:0 30px 120px}
+/* ---------- hero / cover ---------- */
+.cover{padding:60px 0 44px;border-bottom:1px solid var(--line)}
+.cover .strip{
+  font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--paper);background:var(--ink);display:inline-block;padding:5px 12px;margin-bottom:26px;
+}
+[data-theme="dark"] .cover .strip{background:var(--stamp);color:#0E141F}
+.cover h1{
+  font-family:"Spectral",Georgia,serif;font-weight:700;
+  font-size:clamp(34px,5.2vw,54px);line-height:1.08;letter-spacing:-.01em;
+  max-width:760px;
+}
+.cover .sub{margin-top:18px;font-size:17.5px;color:var(--ink-soft);max-width:680px}
+.cover .meta-grid{
+  margin-top:34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.cover .meta-grid div{padding:12px 16px;background:var(--paper-2);border-right:1px solid var(--line)}
+.cover .meta-grid div:last-child{border-right:none}
+.cover .meta-grid .k{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--slate)}
+.cover .meta-grid .v{font-size:14px;font-weight:500;margin-top:3px}
+/* ---------- stamps (signature element) ---------- */
+.stamp{
+  display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:600;
+  letter-spacing:.1em;text-transform:uppercase;
+  border:1.5px solid var(--stamp);color:var(--stamp);background:var(--stamp-soft);
+  border-radius:3px;padding:1px 7px;margin-left:6px;vertical-align:2px;white-space:nowrap;
+}
+.stamp.caution{border-color:var(--caution);color:var(--caution);background:var(--caution-soft)}
+.stamp.alert{border-color:var(--alert);color:var(--alert);background:var(--alert-soft)}
+/* ---------- typography ---------- */
+section.part{padding:54px 0 8px;border-bottom:1px solid var(--line)}
+.part-eyebrow{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--stamp);margin-bottom:8px}
+h2{font-family:"Spectral",Georgia,serif;font-weight:700;font-size:clamp(26px,3.4vw,34px);line-height:1.15;margin-bottom:14px}
+h3{font-family:"Spectral",Georgia,serif;font-weight:600;font-size:21px;margin:34px 0 10px}
+h4{font-size:16px;font-weight:600;margin:24px 0 8px}
+p{margin:0 0 14px;max-width:74ch}
+ul,ol{margin:0 0 16px 22px;max-width:74ch}
+li{margin-bottom:7px}
+a{color:var(--link)}
+strong{font-weight:600}
+.lead{font-size:18px;color:var(--ink-soft)}
+/* ---------- callouts ---------- */
+.callout{border:1px solid var(--line);border-left:4px solid var(--stamp);background:var(--paper-2);border-radius:var(--radius);padding:16px 18px;margin:20px 0}
+.callout.warn{border-left-color:var(--caution)}
+.callout.danger{border-left-color:var(--alert)}
+.callout .c-label{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--slate);margin-bottom:6px}
+.callout p:last-child{margin-bottom:0}
+/* ---------- tables ---------- */
+.tbl-wrap{overflow-x:auto;margin:18px 0 24px;border:1px solid var(--line);border-radius:var(--radius)}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:620px}
+th{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:var(--slate);background:var(--paper-2);padding:10px 12px;border-bottom:2px solid var(--line)}
+td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:none}
+td.num,th.num{font-family:"IBM Plex Mono",monospace;font-size:13px}
+/* ---------- checklists ---------- */
+.checklist{border:1px solid var(--line);border-radius:var(--radius);margin:18px 0 26px;background:var(--paper-2)}
+.checklist .cl-head{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.checklist .cl-head h4{margin:0;font-size:14.5px}
+.checklist .cl-head .cl-count{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--slate);margin-left:auto}
+.checklist label{display:flex;gap:11px;align-items:flex-start;padding:9px 16px;border-bottom:1px dashed var(--line);font-size:14.5px;cursor:pointer}
+.checklist label:last-child{border-bottom:none}
+.checklist input{margin-top:4px;accent-color:var(--stamp);width:15px;height:15px;flex:0 0 15px}
+.checklist input:checked + span{color:var(--slate);text-decoration:line-through}
+.cl-note{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--slate);padding:8px 16px}
+/* ---------- fact-check register ---------- */
+.register .reg-row td:first-child{font-weight:500}
+.reg-src{font-size:12.5px;color:var(--slate)}
+/* ---------- footer ---------- */
+footer{border-top:3px solid var(--ink);margin-top:40px;padding:30px 0 10px;font-size:13.5px;color:var(--slate)}
+footer .f-mono{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+/* ---------- mobile ---------- */
+.nav-toggle{display:none}
+@media (max-width:920px){
+  nav.toc{
+    position:fixed;left:0;top:49px;bottom:0;height:auto;z-index:50;
+    transform:translateX(-100%);transition:transform .22s ease;
+    box-shadow:8px 0 30px rgba(0,0,0,.18);
+  }
+  nav.toc.open{transform:translateX(0)}
+  .nav-toggle{display:inline-block}
+  .page{padding:0 20px 90px}
+  body{font-size:16px}
+}
+@media print{
+  .topbar,nav.toc{display:none}
+  body{background:#fff;color:#000}
+  .page{max-width:100%;padding:0}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <button class="tb-btn nav-toggle" id="navToggle" aria-label="Toggle table of contents" aria-expanded="false">☰ Contents</button>
+  <span class="doc-id">DOC AAM-2026-01</span>
+  <span class="doc-title">THE AMERICAN ABROAD · OPERATING MANUAL</span>
+  <span class="spacer"></span>
+  <button class="tb-btn" id="themeToggle" aria-label="Toggle dark mode">Dark</button>
+</header>
+
+<div class="shell">
+<nav class="toc" id="toc" aria-label="Table of contents">
+  <div class="toc-label">Contents</div>
+  <input class="toc-filter" id="tocFilter" type="search" placeholder="Filter sections…" aria-label="Filter sections">
+  <a href="#register"><span class="n">FC</span>Fact-Check Register</a>
+  <div class="toc-sep"></div>
+  <a href="#part-1"><span class="n">01</span>Should You Actually Move?</a>
+  <a href="#part-2"><span class="n">02</span>Choosing a Country</a>
+  <a href="#part-3"><span class="n">03</span>Immigration &amp; Legal Setup</a>
+  <a href="#part-4"><span class="n">04</span>Taxes: US-Citizen Deep Dive</a>
+  <a href="#part-5"><span class="n">05</span>Banking &amp; Money</a>
+  <a href="#part-6"><span class="n">06</span>Housing</a>
+  <a href="#part-7"><span class="n">07</span>Healthcare &amp; Insurance</a>
+  <a href="#part-8"><span class="n">08</span>Career &amp; Income</a>
+  <a href="#part-9"><span class="n">09</span>Relationships &amp; Family</a>
+  <a href="#part-10"><span class="n">10</span>Mental Health &amp; Identity</a>
+  <a href="#part-11"><span class="n">11</span>Building a Social Life</a>
+  <a href="#part-12"><span class="n">12</span>Daily Life Systems</a>
+  <a href="#part-13"><span class="n">13</span>Children &amp; Education</a>
+  <a href="#part-14"><span class="n">14</span>Retirement &amp; Long-Term Planning</a>
+  <a href="#part-15"><span class="n">15</span>Exit Planning</a>
+  <a href="#part-16"><span class="n">16</span>Master Timeline</a>
+  <div class="toc-sep"></div>
+  <a href="#part-17"><span class="n">17</span>Deep Dive: Spain</a>
+  <a href="#part-18"><span class="n">18</span>Deep Dive: Thailand</a>
+  <a href="#part-19"><span class="n">19</span>Deep Dive: Philippines</a>
+  <a href="#part-20"><span class="n">20</span>US Military Veterans Abroad</a>
+  <div class="toc-sep"></div>
+  <a href="#mistakes"><span class="n">A1</span>25 Common Mistakes</a>
+  <a href="#underestimate"><span class="n">A2</span>25 Things Underestimated</a>
+  <a href="#leverage"><span class="n">A3</span>25 Highest-Leverage Actions</a>
+  <a href="#os"><span class="n">A4</span>The Operating System</a>
+  <a href="#matrix"><span class="n">A5</span>Country Comparison Matrix</a>
+  <a href="#biblio"><span class="n">A6</span>Sources &amp; Bibliography</a>
+</nav>
+
+<main>
+<div class="page">
+
+<!-- ============ COVER ============ -->
+<div class="cover" id="top">
+  <span class="strip">Operating Manual · US Citizen Edition · Fact-Checked June 2026</span>
+  <h1>The American Abroad: leaving the United States and staying gone.</h1>
+  <p class="sub">A complete operating manual for the US citizen who will remain one — taxes, banking, immigration, healthcare, and the human realities of building a life overseas. Includes deep dives on <strong>Spain</strong>, <strong>Thailand</strong>, and the <strong>Philippines</strong>, and a module for US military veterans.</p>
+  <div class="meta-grid">
+    <div><div class="k">Edition</div><div class="v">June 2026</div></div>
+    <div><div class="k">Verification pass</div><div class="v">June 10, 2026</div></div>
+    <div><div class="k">Audience</div><div class="v">US citizens (lifelong IRS filers)</div></div>
+    <div><div class="k">Status</div><div class="v">Educational — not legal/tax advice</div></div>
+  </div>
+</div>
+
+<!-- ============ FACT-CHECK REGISTER ============ -->
+<section class="part register" id="register">
+  <div class="part-eyebrow">Verification</div>
+  <h2>Fact-Check Register</h2>
+  <p class="lead">Every volatile claim in this manual was re-verified against primary or current sources on <strong>June 10, 2026</strong>. Stamps appear inline throughout the manual: <span class="stamp">Verified · Jun 2026</span> means checked against a current source; <span class="stamp caution">Pending law</span> means a rule that is drafted but not enacted; <span class="stamp alert">Confirm before acting</span> means the figure is plausible but was not independently re-verified, or sources conflict.</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <thead><tr><th>Claim</th><th>Status</th><th>Verified value</th><th>Source basis</th></tr></thead>
+    <tbody>
+      <tr class="reg-row"><td>US renunciation fee cut</td><td><span class="stamp">Verified</span></td><td class="num">$2,350 → $450 · final rule published Mar 13, 2026 · effective Apr 13, 2026</td><td class="reg-src">Federal Register final rule; CNN; BDO; Democrats Abroad</td></tr>
+      <tr class="reg-row"><td>FEIE maximum exclusion</td><td><span class="stamp">Verified</span></td><td class="num">$130,000 (2025) · $132,900 (2026)</td><td class="reg-src">IRS.gov (FEIE page; 2026 inflation adjustments)</td></tr>
+      <tr class="reg-row"><td>Foreign housing amounts (2026)</td><td><span class="stamp">Verified</span></td><td class="num">Base $21,264 · standard cap $39,870 · higher city caps apply</td><td class="reg-src">IRS housing cost determinations for 2026</td></tr>
+      <tr class="reg-row"><td>Medicare Part B (2026)</td><td><span class="stamp">Verified</span></td><td class="num">Premium $202.90/mo · deductible $283</td><td class="reg-src">CMS notice (Federal Register, Nov 19, 2025); RRB; CNBC</td></tr>
+      <tr class="reg-row"><td>WEP &amp; GPO repeal</td><td><span class="stamp">Verified</span></td><td class="num">Social Security Fairness Act signed Jan 5, 2025; retroactive to Jan 2024</td><td class="reg-src">SSA announcements (established record)</td></tr>
+      <tr class="reg-row"><td>Spain Golden Visa abolished</td><td><span class="stamp">Verified</span></td><td class="num">No new applications since Apr 3, 2025 (Organic Law 1/2025)</td><td class="reg-src">Spanish official record; multiple 2026 immigration sources</td></tr>
+      <tr class="reg-row"><td>Spain DNV income (2026)</td><td><span class="stamp">Verified</span></td><td class="num">≈€2,849–2,850/mo = 200% of SMI; SMI €1,221/mo under Real Decreto 126/2026 (approved Feb 17, 2026)</td><td class="reg-src">RD 126/2026; Spanish immigration-law sources, 2026</td></tr>
+      <tr class="reg-row"><td>Spain NLV income (2026)</td><td><span class="stamp">Verified</span></td><td class="num">≈€2,400/mo = 400% of IPREM (IPREM €600/mo, €7,200/yr in 2026) + 100% IPREM per dependent</td><td class="reg-src">2026 IPREM guidance; Spanish immigration sources</td></tr>
+      <tr class="reg-row"><td>NLV ↔ DNV in-country switching</td><td><span class="stamp alert">Sources conflict</span></td><td class="num">2026 reports disagree on whether NLV→DNV modification is allowed from inside Spain</td><td class="reg-src">Conflicting 2026 practitioner sources — confirm with UGE-CE or a Spanish immigration lawyer</td></tr>
+      <tr class="reg-row"><td>Thailand remittance-tax exemption</td><td><span class="stamp caution">Pending law</span></td><td class="num">Two-year remittance window drafted; NOT enacted as of early 2026 — current law (Por. 161/2566) still applies</td><td class="reg-src">Thai Revenue Dept statements; Forvis Mazars; Nishimura; Wise (Jan–Feb 2026)</td></tr>
+      <tr class="reg-row"><td>US–Thailand tax treaty exists</td><td><span class="stamp">Verified</span></td><td class="num">Treaty signed 1996; US Social Security taxable only by the US under it</td><td class="reg-src">IRS treaty text (correcting a common claim that no treaty exists)</td></tr>
+      <tr class="reg-row"><td>Philippines SRRV overhaul</td><td><span class="stamp">Verified</span></td><td class="num">Effective Sep 1, 2025: min. age 40; BI clearance mandatory; Classic 50+: $15k (pension) / $30k (none); ages 40–49: $25k / $50k</td><td class="reg-src">PRA revised guidelines; Chambers &amp; Partners; multiple 2026 guides</td></tr>
+      <tr class="reg-row"><td>Exit-tax thresholds</td><td><span class="stamp">Verified</span></td><td class="num">Avg. tax-liability test $206,000 (2025) / $211,000 (2026); net worth $2M; Form 8854 certification</td><td class="reg-src">BDO (Mar 2026) citing IRS figures</td></tr>
+      <tr class="reg-row"><td>FBAR penalty amounts (2026)</td><td><span class="stamp alert">Confirm before acting</span></td><td class="num">Reported ≈$16,536 non-willful / greater of ≈$165,353 or 50% willful (inflation-adjusted)</td><td class="reg-src">Not independently re-verified — confirm current figures at fincen.gov</td></tr>
+      <tr class="reg-row"><td>Thailand LTR requirements</td><td><span class="stamp alert">Confirm before acting</span></td><td class="num">Program relaxed in 2025; some sources report the $80k income test was removed/eased for certain categories</td><td class="reg-src">Verify current criteria directly with Thailand BOI before relying on any LTR figure</td></tr>
+      <tr class="reg-row"><td>Cost-of-living figures</td><td><span class="stamp caution">Directional only</span></td><td class="num">Numbeo and similar crowdsourced data, Apr–Jun 2026 snapshots</td><td class="reg-src">Treat as planning ranges, not precise budgets</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="callout">
+    <div class="c-label">How to read this manual</div>
+    <p>Stable mechanics (how FEIE works, what a PFIC is, how the saving clause operates) change rarely and are presented as settled. Dollar amounts, visa thresholds, and anything stamped <span class="stamp caution">Pending law</span> or <span class="stamp alert">Confirm before acting</span> should be re-verified against the primary source on the day you act. Rules cited here changed three times in the eighteen months before publication — assume they will change again.</p>
+  </div>
+</section>
+
+<!-- ============ PART 1 ============ -->
+<section class="part" id="part-1">
+  <div class="part-eyebrow">Part 01 · Decision</div>
+  <h2>Should You Actually Move Abroad?</h2>
+  <p class="lead">The visa is the easy part. The recurring failure mode reported across expat communities is not bureaucracy — it is loneliness, friendship-rebuilding, and fatigue that arrive six to eighteen months in, after the paperwork is done.</p>
+
+  <h3>Why Americans move — and why they come back</h3>
+  <p>Motivations cluster into cost-of-living arbitrage and FIRE, healthcare access, lifestyle and climate, relationships, remote-work opportunity, political or cultural disaffection, adventure, and family heritage. The return-drivers are just as consistent: <strong>isolation and loneliness</strong>, difficulty forming deep friendships, bureaucratic fatigue, missing aging parents and grandchildren, a career re-entry penalty, relationship breakdown, language-barrier exhaustion, financial miscalculation, and the slow realization that internal problems made the trip too. People who move <em>toward</em> something report better outcomes than people who move <em>away</em> from something.</p>
+
+  <h3>Which kind of mover are you?</h3>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Type</th><th>Horizon</th><th>Visa basis</th><th>Tax exposure</th><th>Key risk</th></tr></thead>
+    <tbody>
+      <tr><td>Immigrant</td><td>Permanent</td><td>PR track</td><td>Full host-resident tax + US</td><td>Identity shift, language</td></tr>
+      <tr><td>Traditional expat</td><td>Multi-year, employer-tied</td><td>Work permit</td><td>Host + US, often equalized</td><td>Assignment ends abruptly</td></tr>
+      <tr><td>Digital nomad</td><td>Months–years, mobile</td><td>DNV / tourist</td><td>183-day residency traps</td><td>Tax-residency ambiguity</td></tr>
+      <tr><td>Student</td><td>1–4 years</td><td>Student visa</td><td>Usually below thresholds</td><td>Work limits, return expectation</td></tr>
+      <tr><td>Retiree</td><td>Long-term</td><td>Passive-income visa</td><td>US-source income + host rules</td><td>Healthcare, Medicare gap, currency</td></tr>
+      <tr><td>Entrepreneur</td><td>Long-term</td><td>Startup / self-employ</td><td>SE tax 15.3%, GILTI traps</td><td>Foreign-corp structuring</td></tr>
+      <tr><td>Remote worker (W-2)</td><td>Variable</td><td>DNV</td><td>Employer PE / payroll risk</td><td>Employer says no</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>The five readiness assessments</h3>
+  <p><strong>Relocation:</strong> a visa pathway you qualify for today; document pipeline (apostilles, FBI check) started; a funded soft-landing reserve; an exit plan. <strong>Psychological:</strong> tolerance for being functionally illiterate at daily tasks for months; no untreated depression or anxiety that isolation would amplify; honest answer to toward-vs-away. <strong>Financial:</strong> 6–12 months liquid in USD; a budget that includes US tax prep ($500–$2,500+/yr), trips home, and double insurance; no plan that depends on buying local funds. <strong>Career:</strong> portable or locally replaceable income; written employer permission if remote; credential recognition checked; a realistic US re-entry story. <strong>Relationship:</strong> a partner equally committed (trailing-spouse resentment is a leading divorce driver abroad); a plan for aging parents; Hague custody exposure understood if children are involved.</p>
+
+  <h3>The "Should You Move?" framework</h3>
+  <ol>
+    <li><strong>Visa</strong> — is there a legal pathway you qualify for today? If no, stop or fix first.</li>
+    <li><strong>Money</strong> — can you fund the move, 12 months of living, and a forced return? If no, build the fund.</li>
+    <li><strong>Income</strong> — portable or locally replaceable? If no, solve before moving.</li>
+    <li><strong>Health</strong> — destination coverage plus a Medicare/return contingency? If no, solve.</li>
+    <li><strong>People</strong> — a realistic social-integration plan and an aligned partner? If no, this is your highest regret risk.</li>
+    <li><strong>Why</strong> — toward or away? If purely away, reconsider; geography rarely fixes internal problems.</li>
+  </ol>
+  <div class="callout warn"><div class="c-label">What people underestimate</div><p>That the hardest part comes after the paperwork. The move is a project with a finish line; building a life has none.</p></div>
+</section>
+
+<!-- ============ PART 2 ============ -->
+<section class="part" id="part-2">
+  <div class="part-eyebrow">Part 02 · Selection</div>
+  <h2>Choosing a Country</h2>
+  <p>Evaluate every candidate on five axes, weighted by your own profile:</p>
+  <ul>
+    <li><strong>Immigration:</strong> visa pathways you actually qualify for; renewal risk (annual vs multi-year); PR timeline; citizenship timeline and dual-citizenship rules for Americans; family inclusion.</li>
+    <li><strong>Finances:</strong> interaction with US tax (treaty? totalization? wealth tax? foreign-asset reporting?); cost of living; housing and foreign-ownership rules; local salaries; currency stability.</li>
+    <li><strong>Quality of life:</strong> safety; healthcare quality and access by visa type; schools; infrastructure and internet; climate; language barrier.</li>
+    <li><strong>Social integration:</strong> ease of making friends; openness to foreigners and to Americans specifically; integration expectations; maturity of the expat community.</li>
+    <li><strong>Long-term risk:</strong> political, currency, economic, and regulatory volatility. Thailand's remittance-rule whiplash and Spain's Golden Visa abolition are recent proof that visa and tax regimes move under your feet.</li>
+  </ul>
+
+  <h3>Country scorecard template</h3>
+  <p>Score each dimension 1–5 per country, apply your own weights, and force a ranking. The act of weighting is the real value — it surfaces what you actually care about.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Dimension</th><th>Weight</th><th>Country A</th><th>Country B</th><th>Country C</th></tr></thead>
+    <tbody>
+      <tr><td>Visa attainability</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Path to permanence</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Dual-citizenship friendliness</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>US tax interaction (treaty / totalization)</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Cost of living vs income</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Healthcare quality / access</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Safety</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Language barrier (reverse-scored)</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Social integration</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Infrastructure / internet</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Political / currency / regulatory stability</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Proximity / ease of return to US</td><td></td><td></td><td></td><td></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- ============ PART 3 ============ -->
+<section class="part" id="part-3">
+  <div class="part-eyebrow">Part 03 · Legal</div>
+  <h2>Immigration and Legal Setup</h2>
+  <p>The ladder runs entry visa → residence permit (temporary, renewable) → permanent residency → optionally citizenship. Work authorization may or may not attach to a given permit — confirm before assuming you can work. The US permits dual citizenship; naturalizing abroad changes nothing about US tax obligations. Some countries (notably Spain) require <em>you</em> to renounce your prior nationality to naturalize, creating a genuine conflict for Americans.</p>
+
+  <h3>Common immigration mistakes</h3>
+  <ul>
+    <li>Entering on a tourist visa and "figuring it out later" — works until it catastrophically doesn't.</li>
+    <li>Overstaying — bans, fines, and permanent damage to future applications.</li>
+    <li>Letting documents expire mid-process (FBI checks are typically accepted for ~6 months; medical certificates less).</li>
+    <li>Assuming a residence permit includes work rights.</li>
+    <li>Missing a renewal window and resetting the residency clock toward PR/citizenship.</li>
+  </ul>
+
+  <h3>The US apostille process — two different authorities</h3>
+  <p>The US is a Hague Apostille Convention country, but the issuing authority depends on the document's origin:</p>
+  <ul>
+    <li><strong>State documents</strong> (birth and marriage certificates, state background checks, notarized documents) → apostilled by that <strong>state's Secretary of State</strong>.</li>
+    <li><strong>Federal documents</strong> (the FBI Identity History Summary) → apostilled only by the <strong>US Department of State, Office of Authentications</strong> in Washington, DC. A state office cannot apostille an FBI check.</li>
+  </ul>
+  <p>Many countries (Spain among them) specifically require the federal FBI check. Order it through an <strong>FBI-approved channeler</strong> (electronic results in roughly 1–3 business days versus weeks by mail), then submit for federal apostille — mail processing has run 6–8+ weeks, so use a courier service if time is short. The federal authentication fee is $20 per document (Form DS-4194). Many destinations also require <strong>sworn translations</strong> (Spain's <em>traducción jurada</em>), and sometimes the translation itself needs an apostille.</p>
+
+  <div class="checklist" data-list="docs">
+    <div class="cl-head"><h4>Pre-move document checklist</h4><span class="cl-count"></span></div>
+    <label><input type="checkbox" data-k="docs-1"><span>Passport valid 12+ months with blank pages</span></label>
+    <label><input type="checkbox" data-k="docs-2"><span>FBI background check, apostilled (plus any required state checks)</span></label>
+    <label><input type="checkbox" data-k="docs-3"><span>Birth certificate — certified, apostilled, translated</span></label>
+    <label><input type="checkbox" data-k="docs-4"><span>Marriage / divorce certificates — apostilled, translated</span></label>
+    <label><input type="checkbox" data-k="docs-5"><span>Diplomas and transcripts (for work / DNV routes), apostilled</span></label>
+    <label><input type="checkbox" data-k="docs-6"><span>Proof of income and savings — bank letters, tax returns</span></label>
+    <label><input type="checkbox" data-k="docs-7"><span>Health-insurance certificate meeting visa requirements</span></label>
+    <label><input type="checkbox" data-k="docs-8"><span>Medical certificate where required</span></label>
+    <label><input type="checkbox" data-k="docs-9"><span>Multiple certified copies of everything; scans in an encrypted vault + one set with a trusted US contact</span></label>
+    <div class="cl-note">Checklist state is saved in your browser only.</div>
+  </div>
+</section>
+
+<!-- ============ PART 4 ============ -->
+<section class="part" id="part-4">
+  <div class="part-eyebrow">Part 04 · Taxes — the longest section by design</div>
+  <h2>Taxes: The US-Citizen Deep Dive</h2>
+  <p class="lead">The United States taxes its citizens on worldwide income regardless of where they live — one of only two countries on Earth that does. Everything in this section follows from that fact.</p>
+
+  <h3>4.1 Citizenship-based taxation fundamentals</h3>
+  <p>You must file a federal return reporting worldwide income every year you meet the filing threshold — even with zero US-source income, even if you owe nothing. Self-employment triggers a filing requirement at just $400 of net SE income. Deadlines: April 15 standard; an <strong>automatic two-month extension to June 15</strong> if your tax home and abode are abroad on the due date (attach a statement); a further extension to <strong>October 15</strong> via Form 4868. <strong>Interest accrues from April 15</strong> on any tax owed — the extension is to file, not to pay.</p>
+
+  <h3>4.2 FEIE vs Foreign Tax Credit</h3>
+  <p>The <strong>Foreign Earned Income Exclusion</strong> (Form 2555) excludes up to <strong>$130,000 for 2025 and $132,900 for 2026</strong> <span class="stamp">Verified · IRS</span> of foreign <em>earned</em> income per qualifying person — wages and self-employment income only, never dividends, interest, capital gains, pensions, or Social Security. Qualify by either the <strong>Physical Presence Test</strong> (330 full days in foreign countries within any 12-month period; strict day-count, friendly to new movers) or the <strong>Bona Fide Residence Test</strong> (resident of a foreign country for an uninterrupted period including a full calendar year; facts-and-circumstances, allows US trips).</p>
+  <p>The <strong>Foreign Tax Credit</strong> (Form 1116) is a dollar-for-dollar credit for foreign income taxes paid, with a 1-year carryback and 10-year carryforward. The choice is strategic:</p>
+  <ul>
+    <li><strong>Low-tax country</strong> (much of Southeast Asia for foreign income): FEIE usually wins — there is little foreign tax to credit.</li>
+    <li><strong>High-tax country</strong> (most of Western Europe, including Spain): FTC usually wins — foreign tax exceeds US liability, generates excess credit carryforwards, and unlike FEIE it preserves earned income for IRA eligibility.</li>
+    <li>They can be combined (FEIE on the first dollars, FTC on the rest) but never on the same dollar.</li>
+  </ul>
+  <div class="callout danger"><div class="c-label">Revocation trap</div><p>If you elect FEIE and then revoke it, you cannot re-elect for <strong>five tax years</strong> without IRS consent. Do not switch between FEIE and FTC casually — model both before choosing.</p></div>
+  <p>Form 2555 also provides a <strong>foreign housing exclusion/deduction</strong>: for 2026 the base amount is <strong>$21,264</strong> (16% of the FEIE cap) and the standard expense cap is <strong>$39,870</strong> (30%), with higher caps for listed high-cost cities. <span class="stamp">Verified · Jun 2026</span></p>
+
+  <h3>4.3 State tax residency — the trap people forget</h3>
+  <p>Most states stop taxing you when you genuinely leave. <strong>"Sticky states" do not</strong> — the most aggressive are <strong>California, New Mexico, South Carolina, and Virginia</strong> (New York, Massachusetts, New Jersey, and Connecticut are also difficult). They tax on <em>domicile</em> — your intent to return — and most do not recognize the FEIE, so you can owe state tax in a year you owe $0 federal.</p>
+  <p><strong>The clean strategy:</strong> establish domicile in a no-income-tax state <em>before</em> leaving — Florida, Texas, South Dakota, Washington, Nevada (also Alaska, Wyoming, Tennessee, and New Hampshire, which finished phasing out its interest-and-dividends tax in 2025). The paper trail should show CA → no-tax state → abroad, never CA → abroad.</p>
+  <p><strong>What keeps the claws attached:</strong> a driver's license, voter registration, a permanent home, vehicle registration, bank accounts at the old address, doctors, club memberships, even a storage unit. California puts the burden of proof on you and audits former residents years later (the <em>Appeal of Bragg</em> factors and the decades-long <em>Hyatt</em> litigation are the cautionary tales). California's safe harbor covers those leaving on an employment contract of 546+ consecutive days who spend no more than 45 days/year in-state. A mail-forwarding box alone is a sham if you keep real ties — back it with a lease or license, registration, and time on the ground.</p>
+
+  <h3>4.4 Investments — the PFIC trap (read this twice)</h3>
+  <div class="callout danger"><div class="c-label">The single most expensive mistake available to you</div><p><strong>Never buy foreign-domiciled mutual funds or ETFs as a US citizen.</strong> Non-US pooled funds — UCITS ETFs, foreign mutual funds, many foreign insurance and pension wrappers — are PFICs. Under the default §1291 regime, gains are taxed at the <em>highest ordinary rate</em> for each year of your holding period plus an interest charge, with effective rates that can exceed 50%. Each fund requires its own Form 8621 — the IRS's own instructions estimate the learning-plus-preparation burden can exceed 30 hours per form, and professionals charge $500–$1,500 per form. An unfiled 8621 can hold your statute of limitations open indefinitely.</p></div>
+  <p><strong>The fix:</strong> keep investments US-domiciled. A US-domiciled fund holding foreign stocks (VXUS, VEA, IXUS) is <em>not</em> a PFIC; individual foreign stocks are not PFICs. Keep a US brokerage, and decline your foreign bank's fund recommendations every single time.</p>
+
+  <h4>Which brokerages tolerate expats (recurring 2026 pattern)</h4>
+  <ul>
+    <li><strong>Expat-friendly:</strong> Charles Schwab International (dedicated non-resident platform, $0 minimum since 2025) and Interactive Brokers (200+ countries) are the two consistently reliable options.</li>
+    <li><strong>Restrictive:</strong> Vanguard is reported as the most aggressive about closing or restricting non-resident accounts; Fidelity commonly allows holding existing positions but blocks new mutual-fund purchases and limits countries. Morgan Stanley, Merrill, UBS, Wells Fargo, Ameriprise, TIAA, and USAA have all restricted or closed expat accounts.</li>
+    <li><strong>The trigger</strong> is usually the address change — sometimes a foreign IP or a service call from a foreign number.</li>
+  </ul>
+  <p><strong>Pre-move sequence:</strong> 3–6 months out, open Schwab International or IBKR as a funded backup; convert mutual-fund positions to equivalent ETFs (ETFs transfer cleanly cross-broker); set a US trusted contact; change your address only after backups are confirmed. If an account is restricted anyway, transfer in kind via ACATS — never liquidate, which is a taxable event.</p>
+
+  <h3>4.5 Retirement accounts</h3>
+  <ul>
+    <li><strong>Roth IRA:</strong> US-tax-free in retirement, but many countries do not recognize Roth status and may tax growth or distributions — a recurring problem in Spain (Part 17).</li>
+    <li><strong>Traditional IRA / 401(k) / TSP:</strong> generally recognized as pensions under many US treaties and taxed on distribution.</li>
+    <li><strong>Roth conversions abroad:</strong> years when FEIE zeroes out earned income can be ideal low-bracket years to convert Traditional → Roth — but model the host country's tax on the conversion first.</li>
+    <li><strong>Early access:</strong> Roth conversion ladders and 72(t)/SEPP work mechanically from abroad; confirm host-country treatment.</li>
+    <li><strong>The FEIE/IRA trap:</strong> if you exclude all earned income with FEIE, you have no "compensation" left to support an IRA contribution. Either leave income unexcluded or use FTC instead — a key reason FTC wins in high-tax countries. The 2025 IRA limit is $7,000 ($8,000 at 50+).</li>
+  </ul>
+
+  <h3>4.6 Self-employment abroad</h3>
+  <p><strong>Self-employment tax (15.3%) applies even when FEIE zeroes out your income tax</strong> — FEIE excludes income from income tax, not from SE tax. <strong>Totalization agreements</strong> prevent double Social Security taxation: the SSA listed 31 agreements in force as of late 2025, concentrated in Europe plus Australia, Japan, South Korea, Canada, and others. With a Certificate of Coverage you pay into one system only. <strong>The US has no totalization agreement with Thailand or the Philippines</strong> — self-employed Americans there owe US SE tax with no offset. Owning a foreign company can trigger <strong>GILTI</strong> and <strong>Subpart F</strong> inclusions plus Form 5471/8865 filing — owner-operators who incorporate locally for liability reasons walk into this blind.</p>
+
+  <h3>4.7 Reporting requirements — the penalty minefield</h3>
+  <ul>
+    <li><strong>FBAR (FinCEN Form 114):</strong> required when the <em>aggregate</em> of your foreign financial accounts exceeds <strong>$10,000 at any moment</strong> in the year — bank, brokerage, many pension accounts, and accounts you merely have signature authority over. Filed with FinCEN via BSA E-Filing; due April 15 with automatic extension to October 15. Inflation-adjusted civil penalties reported for 2026: roughly $16,536 per non-willful violation and, for willful violations, the greater of roughly $165,353 or 50% of the balance <span class="stamp alert">Confirm at FinCEN</span>. <em>Bittner v. United States</em> held non-willful penalties apply per report, not per account.</li>
+    <li><strong>FATCA (Form 8938):</strong> attached to the 1040. Thresholds for Americans abroad: single $200,000 last-day / $300,000 any-day; MFJ $400,000 / $600,000. Filing 8938 does not satisfy FBAR — you often file both.</li>
+    <li><strong>Forms 3520 / 3520-A:</strong> foreign trusts — including certain foreign pensions and savings plans treated as foreign trusts, a notorious trap. Penalties start at $10,000.</li>
+    <li><strong>Forms 5471 / 8865 / 8621:</strong> foreign corporations, partnerships, PFICs — $10,000+ per-form penalty exposure.</li>
+  </ul>
+  <div class="callout warn"><div class="c-label">The recurring horror story — and the way out</div><p>An American invests in local funds on a banker's advice, holds a local pension, files nothing — then discovers years of compounding penalties and an open statute of limitations. The <strong>Streamlined Filing Compliance Procedures</strong> let non-willful filers catch up (3 years of returns + 6 years of FBARs), usually penalty-free, <em>if they come forward before the IRS makes contact</em>.</p></div>
+
+  <h3>4.8 Treaties and the saving clause</h3>
+  <p>Every US tax treaty contains a <strong>saving clause</strong> preserving the US's right to tax its citizens as if the treaty did not exist, with narrow carve-outs. Treaties matter for pensions, students, and non-citizens — but for citizens, the FTC and FEIE do the real double-tax prevention. "There's a treaty, so I won't be double-taxed" is the most common misunderstanding in expat taxation: relief must be affirmatively claimed, and the saving clause limits it.</p>
+
+  <h3>4.9 Exit strategies — renunciation</h3>
+  <p>Renunciation is a serious, generally irreversible act performed before a consular officer abroad. The <strong>covered-expatriate</strong> tests (meeting any one triggers exit-tax exposure): net worth ≥ <strong>$2 million</strong>; five-year average annual net income-tax liability above <strong>$206,000 (2025) / $211,000 (2026)</strong>; or failure to certify five years of tax compliance on Form 8854. <span class="stamp">Verified · Jun 2026</span> Covered expatriates face a mark-to-market deemed sale of worldwide assets (gain exclusion roughly $890,000 in 2025 / $910,000 in 2026 <span class="stamp alert">Confirm current figure</span>); IRAs are treated as fully distributed. Most expats never renounce — renunciation does not erase back taxes or unfiled returns. The State Department <strong>cut the renunciation fee from $2,350 to $450</strong>, final rule published March 13, 2026, effective <strong>April 13, 2026</strong> — an 81% reduction restoring the 2010–2014 level. <span class="stamp">Verified · Jun 2026</span> Long-term green-card holders (8 of the last 15 years) face the same exit-tax regime on abandoning status.</p>
+
+  <div class="checklist" data-list="tax">
+    <div class="cl-head"><h4>Tax due-diligence checklist</h4><span class="cl-count"></span></div>
+    <label><input type="checkbox" data-k="tax-1"><span>State domicile plan decided before departure</span></label>
+    <label><input type="checkbox" data-k="tax-2"><span>FEIE vs FTC modeled for your destination — strategy chosen deliberately</span></label>
+    <label><input type="checkbox" data-k="tax-3"><span>Every investment confirmed US-domiciled — zero PFICs</span></label>
+    <label><input type="checkbox" data-k="tax-4"><span>Expat-friendly brokerage opened and funded</span></label>
+    <label><input type="checkbox" data-k="tax-5"><span>All foreign accounts inventoried for FBAR / FATCA</span></label>
+    <label><input type="checkbox" data-k="tax-6"><span>Foreign pension / trust 3520 exposure identified</span></label>
+    <label><input type="checkbox" data-k="tax-7"><span>Totalization status confirmed (SE tax exposure)</span></label>
+    <label><input type="checkbox" data-k="tax-8"><span>Calendar set: Apr 15 interest date · Jun 15 auto-extension · Oct 15 filing + FBAR</span></label>
+  </div>
+
+  <h3>Vetting a US expat tax specialist</h3>
+  <p>Look for an EA or CPA with specific international experience; ask directly about PFIC, 3520, 5471, treaty, and Streamlined work. Typical pricing: simple expat return $400–$800; complex returns (self-employment, PFICs, multiple information forms) $1,500–$3,500+. DIY software is viable only for simple W-2/FEIE situations with no foreign funds, businesses, or trusts — once those appear, hire the specialist.</p>
+</section>
+<!-- ============ PART 5 ============ -->
+<section class="part" id="part-5">
+  <div class="part-eyebrow">Part 05 · Money systems</div>
+  <h2>Banking and Money</h2>
+  <h3>Opening foreign accounts as an American</h3>
+  <p>FATCA makes some foreign banks refuse US persons outright — they don't want the reporting burden. Recurring workarounds: large international banks with US-person desks; fintechs (Wise, Revolut where available); opening in person with a local address and tax ID; private banking at higher balances. You will sign a W-9 and the bank will report you. Plan for it rather than fighting it.</p>
+  <h3>Maintaining your US financial identity</h3>
+  <ul>
+    <li><strong>The address problem:</strong> keep a US address — family, or a domicile service in a no-tax state. A foreign address change is the most common trigger for brokerage restrictions.</li>
+    <li><strong>US phone for 2FA:</strong> set up Google Voice (or a port-to-VoIP service) <em>before</em> you leave — it needs a US number to verify, and many banks won't text foreign numbers.</li>
+    <li><strong>Mail:</strong> a virtual-mailbox service scans and forwards US mail.</li>
+    <li><strong>Credit:</strong> keep at least one no-foreign-transaction-fee card; keep older cards open on a small auto-paying charge to preserve US credit history (it does not transfer abroad — expect to build local credit from zero, often via secured products). Freeze all three US bureaus before departure.</li>
+    <li><strong>Transfers:</strong> Wise at the mid-market rate is the community default; wires are slow and expensive; ACH only works between US accounts. Multi-currency accounts reduce conversion friction.</li>
+  </ul>
+  <h3>Money architecture</h3>
+  <p>Hold an emergency fund in <strong>two currencies</strong> — 3–6 months local plus a USD reserve. Keep investments US-domiciled and accept the real currency risk of USD assets against local-currency expenses. Never rely on a single account or a single country: accounts get frozen and closed on both sides.</p>
+  <div class="checklist" data-list="fin">
+    <div class="cl-head"><h4>Financial migration checklist</h4><span class="cl-count"></span></div>
+    <label><input type="checkbox" data-k="fin-1"><span>Schwab International or Interactive Brokers opened and funded</span></label>
+    <label><input type="checkbox" data-k="fin-2"><span>Google Voice number set up; 2FA migrated</span></label>
+    <label><input type="checkbox" data-k="fin-3"><span>Virtual mailbox / US address established</span></label>
+    <label><input type="checkbox" data-k="fin-4"><span>No-FTF credit card(s) in hand; legacy cards on autopay</span></label>
+    <label><input type="checkbox" data-k="fin-5"><span>Credit frozen at all three bureaus</span></label>
+    <label><input type="checkbox" data-k="fin-6"><span>Mutual funds converted to ETFs for portability</span></label>
+    <label><input type="checkbox" data-k="fin-7"><span>Two-currency emergency fund built</span></label>
+  </div>
+</section>
+
+<!-- ============ PART 6 ============ -->
+<section class="part" id="part-6">
+  <div class="part-eyebrow">Part 06 · Shelter</div>
+  <h2>Housing</h2>
+  <p><strong>Rent first — always.</strong> Never buy before living somewhere 6–12 months. Foreign-ownership rules vary enormously: Thailand and the Philippines bar foreigners from owning land entirely (condos are the exception, within quotas); Spain has no restriction. Expect guarantor systems or multi-month deposits in many markets, deposit-return disputes, and "furnished" definitions that range from fully equipped to bare bulbs. Utility and internet setup often requires a local ID, bank account, or tax number you don't have yet — solve the chicken-and-egg deliberately, usually via temporary housing first.</p>
+  <div class="checklist" data-list="apt">
+    <div class="cl-head"><h4>First-apartment checklist</h4><span class="cl-count"></span></div>
+    <label><input type="checkbox" data-k="apt-1"><span>Confirm exactly what "furnished" includes</span></label>
+    <label><input type="checkbox" data-k="apt-2"><span>Photograph everything at move-in, timestamped</span></label>
+    <label><input type="checkbox" data-k="apt-3"><span>Written contract, translated; understand notice and break terms</span></label>
+    <label><input type="checkbox" data-k="apt-4"><span>Confirm who pays utilities and community fees</span></label>
+    <label><input type="checkbox" data-k="apt-5"><span>Verify real internet availability before signing</span></label>
+    <label><input type="checkbox" data-k="apt-6"><span>Confirm the landlord will register you where registration is required for residency</span></label>
+  </div>
+  <div class="callout warn"><div class="c-label">Housing red flags</div><p>Cash-only with no contract · landlord refuses to register you · deposit demanded before viewing · prices that undercut the market in listings aimed at foreigners. All four are scam-or-trouble signals.</p></div>
+</section>
+
+<!-- ============ PART 7 ============ -->
+<section class="part" id="part-7">
+  <div class="part-eyebrow">Part 07 · Health</div>
+  <h2>Healthcare and Insurance</h2>
+  <p>Systems come in public (residency or contribution-based), private, and hybrid forms — and many visas <strong>require</strong> private insurance as an approval condition (Spain's NLV/DNV; Thailand's O-A). Options for Americans: local private insurance (cheapest where available) versus international expat plans (Cigna Global, IMG, GeoBlue, Allianz) that offer portability and sometimes US coverage. Round out with travel, disability, life, liability, and renters coverage as your situation requires.</p>
+  <h3>Medicare — the central retiree decision</h3>
+  <p><strong>Medicare does not cover care outside the United States</strong> (negligible exceptions). At 65 you must choose: enroll in Part B and pay premiums for coverage you can't use abroad, or skip it and accept the <strong>permanent late-enrollment penalty — 10% per full 12 months delayed, for life</strong> — if you ever return. The 2026 standard Part B premium is <strong>$202.90/month</strong> with a <strong>$283</strong> deductible. <span class="stamp">Verified · CMS</span> The return contingency drives the decision: any realistic chance of returning (especially for end-of-life care) argues for keeping Part B; certainty of never returning argues for dropping it. Part A is premium-free for most — keep it. Special Enrollment Periods exist for those working abroad with creditable coverage (8 months) or volunteering 12+ months (6 months).</p>
+  <p>When you leave, you can drop ACA marketplace coverage — mind the transition gap, and note FEIE affects MAGI and subsidy math in your exit year. Plan <strong>prescription continuity</strong> early: controlled substances often cannot cross borders and may be scheduled differently or unavailable abroad. Carry documentation, and take translated copies of your medical records.</p>
+  <div class="checklist" data-list="hc">
+    <div class="cl-head"><h4>Healthcare transition checklist</h4><span class="cl-count"></span></div>
+    <label><input type="checkbox" data-k="hc-1"><span>Visa-compliant insurance secured</span></label>
+    <label><input type="checkbox" data-k="hc-2"><span>Medicare Part B decision made and documented</span></label>
+    <label><input type="checkbox" data-k="hc-3"><span>Prescriptions mapped for legality and availability abroad</span></label>
+    <label><input type="checkbox" data-k="hc-4"><span>Medical records copied and translated</span></label>
+    <label><input type="checkbox" data-k="hc-5"><span>Medical-evacuation coverage where infrastructure is thin</span></label>
+  </div>
+</section>
+
+<!-- ============ PART 8 ============ -->
+<section class="part" id="part-8">
+  <div class="part-eyebrow">Part 08 · Work</div>
+  <h2>Career and Income</h2>
+  <p><strong>Remote work for a US employer requires written permission.</strong> Your presence abroad can create permanent-establishment tax exposure for the company and payroll-withholding complications; many employers respond by converting you to a contractor (shifting SE tax and benefits onto you) or using an employer-of-record. For local work, credential recognition and professional licensing (law, medicine, teaching, accounting) frequently do not transfer — budget for re-certification. Local salaries are often far below US norms; negotiate against the local scale, not your old one. Read employment contracts for termination, notice, and probation terms — foreign labor law is nothing like US at-will employment.</p>
+  <p>The <strong>career re-entry penalty</strong> is a recurring pattern among returnees: gaps, unfamiliar foreign employers on the résumé, and an atrophied network. Mitigate it by keeping US professional ties, remote US work where possible, and current credentials.</p>
+</section>
+
+<!-- ============ PART 9 ============ -->
+<section class="part" id="part-9">
+  <div class="part-eyebrow">Part 09 · People</div>
+  <h2>Relationships and Family</h2>
+  <p><strong>Trailing-spouse isolation</strong> — loss of career, purpose, and network — is a leading source of conflict and early return. Both partners need a path, not just the one with the job. Keep a funded plan for the <strong>emergency flight home</strong>: aging parents are one of the most common reasons people repatriate. Divorcing abroad can change asset and support outcomes dramatically, and the <strong>Hague Convention on International Child Abduction</strong> governs cross-border custody: once children are habitually resident abroad, unilaterally moving them back to the US can legally constitute international child abduction. Understand this before a relationship deteriorates, not after.</p>
+  <div class="checklist" data-list="fam">
+    <div class="cl-head"><h4>Family planning checklist</h4><span class="cl-count"></span></div>
+    <label><input type="checkbox" data-k="fam-1"><span>CRBA / citizenship-transmission plan for children born abroad (Part 13)</span></label>
+    <label><input type="checkbox" data-k="fam-2"><span>Hague custody exposure understood</span></label>
+    <label><input type="checkbox" data-k="fam-3"><span>Aging-parent contingency funded</span></label>
+    <label><input type="checkbox" data-k="fam-4"><span>Wills valid in both jurisdictions (Part 14)</span></label>
+    <label><input type="checkbox" data-k="fam-5"><span>School pathway secured before the move</span></label>
+  </div>
+</section>
+
+<!-- ============ PART 10 ============ -->
+<section class="part" id="part-10">
+  <div class="part-eyebrow">Part 10 · Mind</div>
+  <h2>Mental Health and Identity</h2>
+  <p>The adaptation curve is real and predictable:</p>
+  <ol>
+    <li><strong>Honeymoon</strong> (0–3 months): everything is novel and exciting.</li>
+    <li><strong>Culture shock</strong> (3–6 months): novelty fades; small frustrations compound; daily competence collapses.</li>
+    <li><strong>Frustration / negotiation</strong> (6–12 months): bureaucratic fatigue, peak loneliness, "what did I do?" thoughts.</li>
+    <li><strong>Adaptation</strong> (1–2 years): routines stabilize, language improves, a circle forms.</li>
+    <li><strong>Integration</strong> (2+ years): the place becomes home; a bicultural identity emerges.</li>
+  </ol>
+  <p>The recurring community themes: unexpected loneliness; the difficulty of adult friendship in a new culture; "death by a thousand appointments"; missing ambient belonging long after the excitement fades; identity destabilization ("not fully American here, never local either"); and <strong>reverse culture shock</strong> on visits home — home changed, or you did.</p>
+  <p><strong>Risk indicators worth acting on:</strong> persistent low mood beyond two weeks; withdrawal; escalating alcohol use (a very common pattern in expat-bar cultures); obsessive thoughts of going home; loss of routine; spiking relationship conflict. <strong>Maintenance plan:</strong> daily structure, exercise, language learning (the single biggest lever for both mood and belonging), one recurring social commitment in month one, regular but bounded contact with home, a realistic first trip home, and the expectation that months 6–12 are the hard part. For therapy, note that US-licensed therapists generally cannot legally treat you across national lines — licensure is state-bound — so line up a local English-speaking provider or an internationally-oriented telehealth service.</p>
+  <p>This is a sensitive area: if you're personally struggling rather than planning, talking to a professional where you live — or someone you trust — is worth more than any manual.</p>
+</section>
+
+<!-- ============ PART 11 ============ -->
+<section class="part" id="part-11">
+  <div class="part-eyebrow">Part 11 · Belonging</div>
+  <h2>Building a Social Life</h2>
+  <p>Adult friendship forms through repeated unplanned contact — work, school, neighborhood — and the move erases all of it. Locals already have full networks; cultures differ in friendship formation (warm-but-shallow to outsiders versus cold-but-deep); language gates intimacy. Expat friendships form fast but churn as people leave; local friendships are slower but stable and are the path to real integration. You need both. Be cautious about dating where your residency depends on the relationship.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Horizon</th><th>Integration plan</th></tr></thead>
+    <tbody>
+      <tr><td class="num">30 days</td><td>Join one recurring activity (gym class, language class, hobby club) · say yes to everything · meet the neighbors · attend one expat meetup</td></tr>
+      <tr><td class="num">90 days</td><td>Convert acquaintances to friends — initiate, host · committed language lessons · establish a "third place" · volunteer</td></tr>
+      <tr><td class="num">1 year</td><td>Deepen 2–3 real friendships · a mixed local/expat circle · conversational language · a network you would call in a crisis</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- ============ PART 12 ============ -->
+<section class="part" id="part-12">
+  <div class="part-eyebrow">Part 12 · Logistics</div>
+  <h2>Daily Life Systems</h2>
+  <p><strong>Phones:</strong> keep the US number on Google Voice for banking 2FA; run a local SIM/eSIM for daily life — a dual-SIM phone handles both. <strong>Driving:</strong> get an International Driving Permit from AAA <em>before</em> leaving (it must be issued in your country of citizenship, valid about a year); many countries then require converting to a local license within 6–12 months, sometimes by reciprocity, sometimes by full local test. Learn public transit early; expect appointment-based government offices, midday closures, and cash-vs-card norms that differ from home.</p>
+  <p>The defining bureaucratic surprise is the <strong>chicken-and-egg loop</strong>: you need a local ID or tax number to do anything, an address to get the ID, and sometimes a bank account to get the address. Plan the sequence deliberately. And build routines fast — the same café, gym, and market each week is the antidote to both culture shock and loneliness.</p>
+</section>
+
+<!-- ============ PART 13 ============ -->
+<section class="part" id="part-13">
+  <div class="part-eyebrow">Part 13 · Kids</div>
+  <h2>Children and Education</h2>
+  <p>School options: public (free, immersive, fastest integration, language sink-or-swim), private/bilingual, and international schools (English-medium, expensive, eases transition but slows local integration). <strong>FAFSA and US federal student aid remain available to US-citizen kids regardless of where they live</strong>; US university admissions work internationally.</p>
+  <div class="callout warn"><div class="c-label">The sleeper issue: transmitting citizenship</div><p>A child born abroad to a US-citizen parent acquires citizenship at birth only if the citizen parent meets a physical-presence test. With <strong>one citizen and one non-citizen parent</strong> (INA §301(g)), the citizen parent must have been physically present in the US for <strong>5 years before the birth, at least 2 after age 14</strong> (non-continuous is fine; applies to births on or after Nov 14, 1986). With <strong>two citizen parents</strong> (§301(c)), one parent need only have resided in the US at some point. Document it via a <strong>Consular Report of Birth Abroad (CRBA)</strong> at the embassy promptly. An American who moves abroad young and has children before accumulating 5 years (2 after 14) of US presence may be unable to pass citizenship on.</p></div>
+  <p><strong>Third-culture kids</strong> develop a hybrid identity — adaptable, often multilingual, globally minded, but prone to "where is home?" struggles and repatriation difficulty. Children usually adapt to language and culture faster than their parents do.</p>
+</section>
+
+<!-- ============ PART 14 ============ -->
+<section class="part" id="part-14">
+  <div class="part-eyebrow">Part 14 · Horizon</div>
+  <h2>Retirement and Long-Term Planning</h2>
+  <h3>Social Security abroad</h3>
+  <p>US citizens can receive Social Security payments almost anywhere by direct deposit; only a short list of countries (Cuba, North Korea, and a few others) blocks payment, with withheld amounts generally recoverable on leaving. The country-list and six-month-suspension rules primarily affect <em>non-citizen</em> beneficiaries — for citizens, payments continue. <strong>Totalization agreements</strong> can help you qualify by combining US and foreign credits if you lack 40 US credits. And the <strong>WEP and GPO were repealed</strong> by the Social Security Fairness Act (signed January 5, 2025), retroactive to January 2024 — a significant boost for retirees with non-covered pensions; SSA completed over 3.1 million retroactive payments totaling $17 billion by mid-2025. <span class="stamp">Verified</span></p>
+  <h3>Estate planning across borders</h3>
+  <p>You likely need <strong>wills valid in both jurisdictions</strong>, or one drafted carefully to cover both. Beware <strong>forced heirship</strong> — much of continental Europe and the civil-law world mandates fixed shares to children and spouses regardless of your will. US estate tax still applies to citizens on worldwide assets (with the large unified exemption), while foreign inheritance taxes often tax the <em>recipient</em> and operate on completely different logic. US beneficiary designations and powers of attorney may not be recognized abroad — execute local equivalents.</p>
+  <p><strong>Recurring retirement mistakes:</strong> assuming Medicare travels; ignoring Roth non-recognition; a one-jurisdiction will; USD income against local-currency costs with no hedge; no return contingency.</p>
+</section>
+
+<!-- ============ PART 15 ============ -->
+<section class="part" id="part-15">
+  <div class="part-eyebrow">Part 15 · Contingency</div>
+  <h2>Exit Planning — What If It Goes Wrong?</h2>
+  <p>Job loss, visa denial, relationship breakdown, health crisis, financial emergency — or simply deciding to come home. The core tool is the <strong>soft-landing fund</strong>: 6–12 months of <em>US</em> living expenses, liquid, in USD, earmarked exclusively for a forced return — flights, US housing, insurance re-entry, and a bridge to income. It is separate from your local emergency fund. Keep documents current and backed up, maintain a US address and at least one working US account and card, and understand Hague custody constraints before any unilateral move with children.</p>
+  <div class="checklist" data-list="repat">
+    <div class="cl-head"><h4>Repatriation checklist</h4><span class="cl-count"></span></div>
+    <label><input type="checkbox" data-k="repat-1"><span>Re-establish state domicile (ideally a no-tax state)</span></label>
+    <label><input type="checkbox" data-k="repat-2"><span>Re-enroll in Medicare / ACA — mind SEP windows and penalties</span></label>
+    <label><input type="checkbox" data-k="repat-3"><span>Reactivate US credit and banking</span></label>
+    <label><input type="checkbox" data-k="repat-4"><span>File final host-country return and formally deregister</span></label>
+    <label><input type="checkbox" data-k="repat-5"><span>Close or transfer foreign accounts — final FBAR year still applies</span></label>
+    <label><input type="checkbox" data-k="repat-6"><span>Close the lease properly; recover the deposit; ship or sell belongings</span></label>
+    <label><input type="checkbox" data-k="repat-7"><span>Translated school records for kids</span></label>
+  </div>
+</section>
+
+<!-- ============ PART 16 ============ -->
+<section class="part" id="part-16">
+  <div class="part-eyebrow">Part 16 · Timeline</div>
+  <h2>Master Timeline (US-Citizen-Specific)</h2>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Phase</th><th>Actions</th></tr></thead>
+    <tbody>
+      <tr><td class="num">T−12 mo</td><td>Decide country and visa · start document collection · begin language · establish no-tax-state domicile · open expat-friendly brokerage · consult expat CPA</td></tr>
+      <tr><td class="num">T−6 mo</td><td>Apply for visa · FBI check → apostilles → sworn translations · convert mutual funds to ETFs · Google Voice + virtual mailbox · research insurance · freeze credit</td></tr>
+      <tr><td class="num">T−3 mo</td><td>Visa-compliant insurance · temporary housing · written employer approval · IDP from AAA · medical and dental checkups · prescriptions and records</td></tr>
+      <tr><td class="num">T−1 mo</td><td>Confirm brokerage works from abroad · US trusted contact set · 2FA finalized · flights booked · US bills automated</td></tr>
+      <tr><td class="num">Week 1</td><td>Local SIM · register address where required (<em>empadronamiento</em> etc.) · start residency ID (NIE/TIE, ACR I-Card, TM30 by country) · open local account · change brokerage address only after backups confirmed</td></tr>
+      <tr><td class="num">Month 1</td><td>Residency registration complete · utilities and internet · daily routine · one recurring social activity · locate English-speaking healthcare</td></tr>
+      <tr><td class="num">Day 90</td><td>Language lessons running · third place established · acquaintances → friends · know your local tax-residency clock (183/180 days)</td></tr>
+      <tr><td class="num">Year 1</td><td>File US return (Jun 15 auto-extension; Oct 15 full) · <strong>FBAR by Oct 15</strong> · first host-country return · mixed social circle · conversational language · re-review FEIE vs FTC with real numbers</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<!-- ============ PART 17 SPAIN ============ -->
+<section class="part" id="part-17">
+  <div class="part-eyebrow">Part 17 · Country deep dive</div>
+  <h2>Spain</h2>
+  <p class="lead">The strongest long-term and quality-of-life path of the three — and the heaviest tax and bureaucratic load.</p>
+
+  <h3>Visas (2026)</h3>
+  <ul>
+    <li><strong>Golden Visa: abolished.</strong> Ended April 3, 2025 under Organic Law 1/2025 — no new applications; existing holders renew. Americans can still buy property freely; it just no longer grants residency. <span class="stamp">Verified</span></li>
+    <li><strong>Non-Lucrative Visa (NLV):</strong> passive income only, <strong>no work permitted, including remote work</strong> as consulates now apply it. 2026 requirement ≈ <strong>€2,400/month (€28,800/yr)</strong> for the main applicant — 400% of IPREM (€600/mo in 2026) — plus 100% of IPREM (≈€7,200/yr) per dependent. Consulates increasingly demand proof you have <em>stopped</em> working. <span class="stamp">Verified · Jun 2026</span></li>
+    <li><strong>Digital Nomad Visa (DNV):</strong> for remote workers and freelancers with non-Spanish employers (freelancers ≤20% Spanish-source). 2026 requirement ≈ <strong>€2,849–2,850/month</strong> — 200% of the SMI, raised to €1,221/month by Real Decreto 126/2026 (approved Feb 17, 2026) — plus 75% of SMI for the first dependent and 25% for each additional. Degree or 3 years' experience required; US W-2 employees have been approved with an SSA Certificate of Coverage. The UGE-CE tightened scrutiny in 2026, including a fraud crackdown on fake employment contracts. <span class="stamp">Verified · Jun 2026</span></li>
+    <li><strong>NLV ↔ DNV switching from inside Spain:</strong> 2026 practitioner reports conflict on whether in-country modification is currently allowed. <span class="stamp alert">Confirm with UGE-CE / a lawyer</span></li>
+    <li><strong>Permanence:</strong> PR after 5 years; citizenship after 10 plus A2 Spanish and CCSE culture exams. <strong>Spain requires renouncing prior nationality to naturalize</strong> — Ibero-American countries, the Philippines, Andorra, Equatorial Guinea, Portugal, and Sephardic Jews are exempt; Americans are not. Most US citizens keep PR rather than naturalize. Never spend more than 6 months/year outside Spain or the residency clock resets.</li>
+  </ul>
+
+  <h3>Taxes — the heavy part</h3>
+  <ul>
+    <li><strong>Residency:</strong> 183+ days or center of vital/economic interests → worldwide taxation, roughly 19–47% progressive by region; savings income tops out at 30% above €300k.</li>
+    <li><strong>Beckham Law:</strong> qualifying employees — and, per 2025 jurisprudence, DNV holders — can elect a flat <strong>24% on Spanish-source employment income up to €600,000 and 0% on foreign income for up to 6 years</strong>, plus exemption from Modelo 720 and from wealth tax on non-Spanish assets. Must not have been Spanish tax-resident in the prior 5 years; elect via Modelo 149 within 6 months. <strong>The year-7 cliff:</strong> worldwide income, wealth tax, and Modelo 720 all switch on at once — plan 18 months ahead. (Whether Beckham filers must impute deemed rental income on a Spanish primary residence was disputed in 2025 — TEAC said yes, TSJ Madrid said no — and remains unresolved.)</li>
+    <li><strong>Wealth tax:</strong> on residents' worldwide net assets, up to ≈3.5%, with a ≈€700,000 state exemption and major regional variation (Madrid effectively rebates it; Valencia and Catalunya do not). The national Solidarity Tax (Modelo 718) applies above ≈€3M. Spanish wealth tax paid is creditable as a foreign tax on the US return.</li>
+    <li><strong>Modelo 720:</strong> residents report foreign assets exceeding <strong>€50,000 per category</strong> (accounts; securities; real estate), filed Jan 1–Mar 31 for prior Dec 31 holdings; re-file when a category rises by €20,000+ or assets close. Penalties were softened after an EU Court of Justice ruling but filing is mandatory — and it is entirely separate from FBAR. You do both.</li>
+    <li><strong>The Roth problem:</strong> Spain generally does not recognize Roth IRA tax-free status — qualified distributions that are US-tax-free may be taxed in Spain. Traditional IRA/401(k)/TSP are generally treated as pensions under the treaty. Get dual-jurisdiction advice before any conversion or distribution.</li>
+    <li><strong>Treaty and totalization:</strong> both exist with the US. For most Americans in Spain, <strong>FTC beats FEIE</strong> — Spanish rates exceed US, FTC preserves IRA eligibility, and excess credits carry forward.</li>
+  </ul>
+
+  <h3>Healthcare, cost, and daily reality</h3>
+  <p>Public healthcare (SNS) comes via social-security contributions or the <em>convenio especial</em> pay-in; NLV and DNV applicants must show full-coverage, no-copay private insurance from a Spain-authorized insurer for the visa — inexpensive by US standards, and quality is high. Cost of living (2026, directional): a single person in <strong>Madrid</strong> runs about €820/month plus ≈€1,370 for a one-bedroom in the center — roughly <strong>$2,350/month all-in</strong>; <strong>Valencia</strong> comes in 15–20% cheaper at roughly <strong>$1,700–2,080</strong>. Daily reality is defined by <strong>NIE → TIE</strong> processing, <strong>empadronamiento</strong> (town-hall registration, required for nearly everything), and <strong>cita previa</strong> — the appointment-first bureaucracy whose scarce slots are the single most-cited frustration. TIE fingerprint appointments were backlogged in many regions in 2026; budget 2.5–4 months end-to-end. Big banks (Santander, BBVA, CaixaBank, Sabadell) onboard US persons with a W-9.</p>
+  <p><strong>Community patterns:</strong> people love the lifestyle, walkability, food, safety, and café culture. What drives people out: the cita-previa grind, newcomer setup friction, lower salaries, the language wall outside expat hubs, and — for the affluent — the Beckham year-7 cliff, wealth tax, and Roth/720 complexity.</p>
+</section>
+
+<!-- ============ PART 18 THAILAND ============ -->
+<section class="part" id="part-18">
+  <div class="part-eyebrow">Part 18 · Country deep dive</div>
+  <h2>Thailand</h2>
+  <p class="lead">The easiest lifestyle entry of the three — and no real path to permanence, with a tax regime still in motion.</p>
+
+  <h3>Visas (2026)</h3>
+  <ul>
+    <li><strong>Destination Thailand Visa (DTV):</strong> launched July 2024 — 5-year multiple-entry, <strong>180 days per entry</strong> (one in-country extension of 180 days for ฿10,000), ฿10,000 fee, ฿500,000 financial proof. For remote workers with foreign income or "soft power" activities (Muay Thai, Thai cooking). No Thai work permitted; apply from outside Thailand; dependents allowed. The default nomad choice.</li>
+    <li><strong>LTR (10-year, via BOI):</strong> categories include Wealthy Pensioner, Wealthy Global Citizen, Work-from-Thailand Professional, and Highly Skilled Professional (17% flat tax). Annual reporting replaces 90-day reports; several categories enjoy foreign-income tax exemption. The program was <strong>relaxed in 2025</strong>, and sources differ on current income thresholds — verify directly with the BOI. <span class="stamp alert">Confirm with BOI</span></li>
+    <li><strong>Retirement (Non-O / O-A / O-X):</strong> age 50+; ฿800,000 seasoned in a Thai bank or ฿65,000/month income; O-A requires Thai health insurance; O-X is a 5-year version with higher thresholds.</li>
+    <li><strong>Privilege/Elite:</strong> paid membership (฿650,000–฿5,000,000) for long-stay convenience; no work rights.</li>
+    <li><strong>Visa runs are over</strong> as a long-term plan — back-to-back tourist entries face active crackdowns.</li>
+    <li><strong>Permanence:</strong> PR is very hard (small quota, years of work-permit residence, Thai language); citizenship harder still. Thailand is a long-stay base, not a settlement destination, for most Americans.</li>
+  </ul>
+
+  <h3>Taxes</h3>
+  <ul>
+    <li><strong>Tax residency at 180 days.</strong> Since January 1, 2024 (Departmental Instruction Por. 161/2566), Thai tax residents owe tax on foreign income <strong>remitted into Thailand</strong> in any year, at progressive 5–35% rates. Income earned before January 1, 2024 stays exempt when remitted (Por. 162/2566) — keep documentation proving when funds were earned.</li>
+    <li><strong>The pending fix:</strong> a drafted royal decree / ministerial regulation would exempt foreign income remitted in the year earned or the following year. As of early 2026 it had <strong>not been enacted</strong> — it still required Cabinet and Council of State approval. Do not plan around it until it appears in the Royal Gazette. <span class="stamp caution">Pending law · verified Jun 2026</span></li>
+    <li><strong>A US–Thailand tax treaty exists</strong> (signed 1996) — despite a common claim to the contrary in expat blogs. Under it, <strong>US Social Security is taxable only by the US</strong>, as are most US-government-service pensions. <span class="stamp">Verified · IRS treaty text</span></li>
+    <li><strong>No totalization agreement</strong> — self-employed Americans owe the full 15.3% US SE tax with no offset.</li>
+  </ul>
+
+  <h3>Healthcare, cost, and daily reality</h3>
+  <p>Private hospitals (Bumrungrad, Bangkok Hospital, Samitivej) are excellent and cheap by US standards — the self-insure-vs-buy-coverage debate is a community perennial, but a single ICU stay or evacuation can still run six figures, so most experienced voices say carry real coverage. Cost of living (2026, directional): <strong>Bangkok</strong> singles report ≈$713/month before rent, with comfortable all-in budgets around <strong>$1,200–1,650</strong>; <strong>Chiang Mai</strong> runs ≈$520/month before rent and roughly <strong>$1,000–1,200 all-in</strong>; islands and coasts cost more. Daily reality: <strong>90-day address reporting</strong>, <strong>TM30</strong> landlord registration, branch-dependent banking for foreigners, and the ownership rule — <strong>no land for foreigners; condos allowed</strong> within a building's 49% foreign quota (leaseholds and Thai-company structures for houses are legally risky).</p>
+  <p><strong>Community patterns:</strong> the honeymoon-to-disillusionment arc dominates — arrival euphoria, then friction with visas and banking, remittance-tax anxiety, heat and burning-season pollution, and the ceiling on permanence and deep local friendship. Who thrives: people with stable foreign income, genuine interest in Thai language and culture, and the framing of Thailand as a chosen long-stay base rather than a forever home.</p>
+</section>
+
+<!-- ============ PART 19 PHILIPPINES ============ -->
+<section class="part" id="part-19">
+  <div class="part-eyebrow">Part 19 · Country deep dive</div>
+  <h2>Philippines</h2>
+  <p class="lead">The simplest of the three for a US retiree living on US income — territorial taxation, English everywhere, and unmatched US-benefit infrastructure — with the weakest infrastructure and least consistent healthcare.</p>
+
+  <h3>Visas (2026)</h3>
+  <ul>
+    <li><strong>Tourist long-stay:</strong> US citizens can extend tourist status up to roughly <strong>36 months</strong> before a required exit — the informal "perpetual tourist" route many use.</li>
+    <li><strong>SRRV — overhauled September 1, 2025:</strong> minimum age <strong>lowered from 50 to 40</strong>; Bureau of Immigration clearance now mandatory; program restructured into <strong>Classic</strong> and <strong>Courtesy</strong> categories. Classic deposits: age 50+ with a qualifying pension ($800/mo single, $1,000 couple) → <strong>$15,000</strong>; without → <strong>$30,000</strong>. Ages 40–49: <strong>$25,000</strong> with pension / <strong>$50,000</strong> without. Courtesy (retired diplomats, military, "high achievers"): $1,500 (50+) / $3,000 (40–49). The Classic deposit is refundable and convertible toward a PRA-approved condo. SRRV holders get indefinite multiple-entry stay with <strong>no annual BI reporting and no ACR I-Card</strong>. <span class="stamp">Verified · Jun 2026</span></li>
+    <li><strong>13(a) marriage visa:</strong> for spouses of Filipino citizens — no deposit, but tied to the marriage.</li>
+    <li><strong>Work and quota visas:</strong> employment requires an Alien Employment Permit plus a 9(g) visa; quota immigrant visas are limited. Citizenship is difficult — most Americans live indefinitely on SRRV or 13(a).</li>
+  </ul>
+
+  <h3>Taxes — unusually simple for a US retiree</h3>
+  <p>The Philippines applies <strong>territorial taxation to resident aliens: foreign-source income is generally not taxed.</strong> A US retiree living on Social Security, pensions, and US investment income generally owes little or no Philippine income tax — only Philippine-source income is taxable. A US–Philippines treaty has been in force since 1983; under it, <strong>US Social Security is taxable only by the US</strong>. There is <strong>no totalization agreement</strong>, so self-employed Americans face double Social Security exposure.</p>
+
+  <h3>Healthcare, cost, and daily reality</h3>
+  <p>PhilHealth is basic; private hospital quality varies sharply — strong in Manila and Cebu (St. Luke's, Makati Med), weak in the provinces — which makes <strong>medical-evacuation insurance close to a necessity</strong>. Cost of living (2026, directional): <strong>Metro Manila</strong> singles ≈$588/month before rent with city-center one-bedrooms ≈$640 — roughly <strong>$1,150–1,300 all-in</strong>; <strong>Cebu</strong> totals roughly <strong>$950–1,100</strong>, about 14% cheaper overall with rents nearly 39% lower. The pattern is "cheap but inconsistent": rent, food, and help are cheap; imported goods, reliable power, and fast internet are not. Foreigners <strong>cannot own land</strong> (condos allowed within a 40% building cap; land only via a Filipino spouse or former natural-born status). Non-SRRV long-stayers carry an ACR I-Card and annual BI reporting.</p>
+  <div class="callout"><div class="c-label">US-specific advantages — unique among the three</div><p>The <strong>VA Manila Outpatient Clinic</strong> is the only full VA outpatient clinic outside the United States, alongside the <strong>Manila VA Regional Office</strong> for claims and an <strong>SSA field office at the US Embassy</strong>. Add widespread English and a large US veteran and retiree community, and the Philippines makes US-benefit administration easier than almost anywhere abroad.</p></div>
+  <p><strong>Community patterns:</strong> people stay decades for the low cost, English, warmth, veteran networks, and often a Filipino spouse and family anchor. People leave within two years over infrastructure frustration (power, internet, traffic, typhoons), healthcare inconsistency, bureaucratic friction and foreigner pricing, and isolation outside the hubs. Those anchored by community and realistic about infrastructure thrive; those expecting first-world systems at developing-world prices do not.</p>
+</section>
+
+<!-- ============ PART 20 VETERANS ============ -->
+<section class="part" id="part-20">
+  <div class="part-eyebrow">Part 20 · Module</div>
+  <h2>US Military Veterans Abroad</h2>
+  <ul>
+    <li><strong>VA disability compensation is paid abroad with no reduction</strong>, by direct deposit — a US bank account is the smooth path. Keep a <em>physical</em> address (not just mailing) on file for exam scheduling.</li>
+    <li><strong>Foreign Medical Program (FMP):</strong> reimburses care abroad <strong>only for service-connected conditions</strong> (plus conditions aggravating them, and VR&amp;E participants), under 38 USC §1724. You choose any local provider, pay out of pocket, and file claims (register with VA Form 10-7959f-1; claim with 10-7959f-2). It does not cover non-service-connected care, care in the US, or non-FDA-approved medications. The persistent community complaints: reimbursement often takes about six months, arrives by paper check, and there is no online portal.</li>
+    <li><strong>Exams and appeals:</strong> C&amp;P exams are scheduled near your foreign address, often via contractors or the embassy; claims run through the Manila RO for Philippines residents and Pittsburgh (among others) elsewhere.</li>
+    <li><strong>GI Bill</strong> works at VA-approved foreign institutions. <strong>SBP, DIC, and survivor benefits</strong> are payable abroad; SGLI/VGLI pays overseas (mind VGLI conversion windows). <strong>VA home loans cannot purchase foreign property</strong> — US states and territories only.</li>
+    <li><strong>Military retirement pay</strong> continues abroad without reduction.</li>
+    <li><strong>Tax treatment in the three countries:</strong> VA disability compensation is not taxable by the US and, as a US-government benefit, is generally untouched by Spain, Thailand, or the Philippines — government-service pensions are typically taxable only by the paying state under treaty government-service articles, and the Philippines' territorial system doesn't reach foreign income at all. Thailand's remittance regime makes its treatment of remitted pension income worth confirming case-by-case, though treaty government-pension articles generally protect it. Military retirement pay (distinct from VA disability) is likewise a government pension generally taxable only by the US under those provisions. Confirm specifics with a cross-border professional before relying on this.</li>
+  </ul>
+</section>
+<!-- ============ APPENDICES ============ -->
+<section class="part" id="mistakes">
+  <div class="part-eyebrow">Appendix A1</div>
+  <h2>The 25 Most Common Mistakes</h2>
+  <ol>
+    <li>Buying foreign mutual funds or ETFs — the PFIC disaster.</li>
+    <li>Not severing a sticky-state domicile.</li>
+    <li>Assuming a tax treaty prevents double taxation (the saving clause).</li>
+    <li>Changing your brokerage address before securing an expat-friendly broker.</li>
+    <li>Excluding all income with FEIE, then trying to fund an IRA.</li>
+    <li>Never filing FBAR or Form 8938.</li>
+    <li>Ignoring Form 3520 exposure on foreign pensions.</li>
+    <li>Overstaying a visa.</li>
+    <li>Letting the FBI check or apostille expire mid-process.</li>
+    <li>Assuming a residence permit includes work rights.</li>
+    <li>Dropping Medicare Part B, then returning sick — the lifetime penalty.</li>
+    <li>Buying property before renting and living there first.</li>
+    <li>Trying to buy land where foreigners legally can't (Thailand, Philippines).</li>
+    <li>Relying on visa runs.</li>
+    <li>Moving without a soft-landing fund.</li>
+    <li>Underestimating currency risk on USD income against local costs.</li>
+    <li>A trailing spouse with no purpose — resentment, then return.</li>
+    <li>Having kids abroad without a CRBA / physical-presence plan.</li>
+    <li>Not understanding Hague custody constraints.</li>
+    <li>A one-jurisdiction will meeting a forced-heirship regime.</li>
+    <li>Self-employment in a non-totalization country, blindsided by 15.3% SE tax.</li>
+    <li>Treating a Roth as tax-free where it isn't (Spain).</li>
+    <li>DIY-ing a complex expat return.</li>
+    <li>No English-speaking healthcare or therapy lined up.</li>
+    <li>Expecting friendship and integration to happen passively.</li>
+  </ol>
+</section>
+
+<section class="part" id="underestimate">
+  <div class="part-eyebrow">Appendix A2</div>
+  <h2>The 25 Things Americans Most Often Underestimate</h2>
+  <ol>
+    <li>How hard adult friendship is abroad.</li>
+    <li>Loneliness at months 6–12.</li>
+    <li>Bureaucratic fatigue.</li>
+    <li>That US tax filing never ends.</li>
+    <li>The cost and time of double tax preparation.</li>
+    <li>Language as the key to belonging.</li>
+    <li>Reverse culture shock.</li>
+    <li>How much they'll miss aging parents and grandkids.</li>
+    <li>The PFIC trap's severity.</li>
+    <li>State tax stickiness.</li>
+    <li>Brokerage account-closure risk.</li>
+    <li>Appointment-based bureaucracy.</li>
+    <li>The ID ↔ address ↔ bank chicken-and-egg loop.</li>
+    <li>Medicare's no-coverage-abroad reality.</li>
+    <li>Currency swings.</li>
+    <li>The career re-entry penalty.</li>
+    <li>How long residency processes take.</li>
+    <li>Apostille and translation lead times.</li>
+    <li>Trailing-spouse strain.</li>
+    <li>Healthcare inconsistency or insurance mandates by country.</li>
+    <li>Tax-rule volatility (Thailand remittance, Spain Golden Visa).</li>
+    <li>The year-7 Beckham cliff.</li>
+    <li>That naturalizing abroad doesn't end US taxes.</li>
+    <li>Prescription and controlled-substance border issues.</li>
+    <li>That running away rarely fixes internal problems.</li>
+  </ol>
+</section>
+
+<section class="part" id="leverage">
+  <div class="part-eyebrow">Appendix A3</div>
+  <h2>The 25 Highest-Leverage Actions</h2>
+  <ol>
+    <li>Establish no-tax-state domicile before leaving.</li>
+    <li>Open Schwab International or Interactive Brokers early.</li>
+    <li>Convert all funds to US-domiciled ETFs.</li>
+    <li>Model FEIE vs FTC and choose deliberately.</li>
+    <li>Hire a vetted expat CPA for year one.</li>
+    <li>Start the FBI check and apostilles early.</li>
+    <li>Set up Google Voice and a virtual mailbox.</li>
+    <li>Freeze your credit.</li>
+    <li>Build a 6–12 month USD soft-landing fund.</li>
+    <li>Decide and document the Medicare Part B strategy.</li>
+    <li>Line up visa-compliant insurance.</li>
+    <li>Learn the language from day one.</li>
+    <li>Join one recurring social activity in month one.</li>
+    <li>Get an IDP from AAA before leaving.</li>
+    <li>Inventory all foreign accounts for FBAR/FATCA.</li>
+    <li>Decline every foreign-fund recommendation.</li>
+    <li>Get employer remote-work permission in writing.</li>
+    <li>Make wills valid in both jurisdictions.</li>
+    <li>Plan CRBA physical presence if having kids abroad.</li>
+    <li>Keep US credit cards open and active.</li>
+    <li>Rent before buying.</li>
+    <li>Calendar June 15, October 15, and FBAR deadlines.</li>
+    <li>Keep a trusted US contact with account authority.</li>
+    <li>Know your local tax-residency clock (183/180 days).</li>
+    <li>Treat integration as a project with milestones.</li>
+  </ol>
+</section>
+
+<section class="part" id="os">
+  <div class="part-eyebrow">Appendix A4</div>
+  <h2>The Moving Abroad Operating System</h2>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Phase</th><th>Window</th><th>Objective</th></tr></thead>
+    <tbody>
+      <tr><td><strong>0 · Decide</strong></td><td class="num">T−12+ mo</td><td>Run the six-question framework · pick country and visa · consult expat CPA · establish no-tax-state domicile</td></tr>
+      <tr><td><strong>1 · Financial chassis</strong></td><td class="num">T−6–12 mo</td><td>Expat brokerage · ETF conversion · Google Voice · virtual mailbox · credit freeze · soft-landing fund</td></tr>
+      <tr><td><strong>2 · Documents</strong></td><td class="num">T−3–6 mo</td><td>FBI check → apostille → sworn translation · certificates · insurance · visa application</td></tr>
+      <tr><td><strong>3 · Logistics</strong></td><td class="num">T−1–3 mo</td><td>Temporary housing · IDP · medical and prescriptions · employer sign-off · flights</td></tr>
+      <tr><td><strong>4 · Land</strong></td><td class="num">Week 1–Month 1</td><td>SIM · address registration · residency ID · local account · routine · one social commitment</td></tr>
+      <tr><td><strong>5 · Integrate</strong></td><td class="num">Day 90–Year 1</td><td>Language · friendships · third place · first US and host filings · FBAR · re-review tax strategy</td></tr>
+      <tr><td><strong>6 · Sustain &amp; hedge</strong></td><td class="num">Ongoing</td><td>Maintain US ties and the soft-landing fund · annual review · keep the exit plan current</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Staged decision gates</h3>
+  <ol>
+    <li><strong>Gate 1 — honesty:</strong> a viable visa, 12 months of funding plus a forced-return reserve, and a social-integration plan. Anything missing → fix before moving.</li>
+    <li><strong>Gate 2 — chassis:</strong> backup brokerage funded and working; documents in hand.</li>
+    <li><strong>Gate 3 — landing:</strong> legal residency secured; local account open.</li>
+    <li><strong>Gate 4 — the dip:</strong> months 6–12 are the trough. Persistent low mood beyond a month, escalating drinking, or obsessive return thoughts → seek help and reassess fit.</li>
+    <li><strong>Gate 5 — permanence (year 2–3):</strong> integrating (language, friends, routine) and the tax/healthcare math sustainable? Yes → pursue PR or long-term status. No → execute the exit plan with the soft-landing fund intact.</li>
+  </ol>
+</section>
+
+<section class="part" id="matrix">
+  <div class="part-eyebrow">Appendix A5</div>
+  <h2>Country Comparison Matrix — for a US Citizen</h2>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Dimension</th><th>Spain</th><th>Thailand</th><th>Philippines</th></tr></thead>
+    <tbody>
+      <tr><td>Visa attainability</td><td>Moderate (NLV / DNV)</td><td>Easy (DTV)</td><td>Easy (long-stay / SRRV)</td></tr>
+      <tr><td>Path to permanence</td><td><strong>Strong</strong> — PR 5y, citizenship 10y</td><td>Weak — no realistic PR/citizenship</td><td>Moderate — indefinite SRRV/13(a)</td></tr>
+      <tr><td>Dual citizenship for Americans</td><td>No — renunciation required</td><td>N/A — no path</td><td>Keep US citizenship; no naturalization needed to stay</td></tr>
+      <tr><td>Tax complexity (US citizen)</td><td><strong>High</strong> — worldwide, wealth tax, 720, Roth issue</td><td>Medium — remittance regime, unsettled</td><td><strong>Low</strong> — territorial; US income largely untaxed</td></tr>
+      <tr><td>US treaty / totalization</td><td>Treaty ✔ · Totalization ✔</td><td>Treaty ✔ · Totalization ✘</td><td>Treaty ✔ · Totalization ✘</td></tr>
+      <tr><td>Healthcare</td><td>Excellent; insurance required for visa</td><td>Excellent private, inexpensive</td><td>Variable; evacuation cover advised</td></tr>
+      <tr><td>Cost of living (single, all-in)</td><td class="num">~$1,700–2,350/mo</td><td class="num">~$1,000–1,650/mo</td><td class="num">~$950–1,300/mo</td></tr>
+      <tr><td>Integration ease</td><td>Moderate — language, cita fatigue</td><td>Hard — language, permanence ceiling</td><td>Easy linguistically; socially variable</td></tr>
+      <tr><td>US-specific support</td><td>Limited</td><td>Limited</td><td><strong>Strong</strong> — VA clinic, SSA office, veteran community</td></tr>
+      <tr><td>Long-term viability</td><td><strong>Highest</strong> — settlement + EU access</td><td>Medium — long-stay base</td><td>High for a retiree on US income</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout"><div class="c-label">Bottom line by profile</div><p><strong>Spain</strong> — working-age, want EU permanence and quality of life, can absorb tax complexity. <strong>Thailand</strong> — remote worker or early retiree wanting low-friction lifestyle at low cost, fine without permanence. <strong>Philippines</strong> — retiree on US Social Security, pension, or VA income who values English, simple taxes, and US-benefit infrastructure.</p></div>
+</section>
+
+<section class="part" id="biblio">
+  <div class="part-eyebrow">Appendix A6</div>
+  <h2>Sources and Bibliography</h2>
+  <p>Primary and verification sources used in the June 2026 fact-check pass, plus the research base. Always prefer the primary source on the day you act.</p>
+  <h3>US government — primary</h3>
+  <ul>
+    <li><a href="https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion" rel="noopener">IRS — Figuring the Foreign Earned Income Exclusion</a> (FEIE $130,000 / $132,900)</li>
+    <li><a href="https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill" rel="noopener">IRS — Tax year 2026 inflation adjustments</a></li>
+    <li><a href="https://www.irs.gov/businesses/international-businesses/thailand-tax-treaty-documents" rel="noopener">IRS — US–Thailand tax treaty documents</a></li>
+    <li><a href="https://www.federalregister.gov/documents/2025/11/19/2025-20251/medicare-program-medicare-part-b-monthly-actuarial-rates-premium-rates-and-annual-deductible" rel="noopener">CMS / Federal Register — 2026 Medicare Part B premium and deductible</a></li>
+    <li><a href="https://www.fincen.gov/" rel="noopener">FinCEN — FBAR (Form 114) filing and current penalty figures</a></li>
+    <li><a href="https://www.ssa.gov/international/" rel="noopener">SSA — international programs, totalization agreements, payments abroad</a></li>
+    <li><a href="https://travel.state.gov/" rel="noopener">US State Department — apostilles, CRBA, renunciation (final rule Mar 13, 2026; $450 fee effective Apr 13, 2026)</a></li>
+    <li><a href="https://www.uscis.gov/" rel="noopener">USCIS — citizenship transmission at birth (INA §301)</a></li>
+    <li><a href="https://www.va.gov/health-care/foreign-medical-program/" rel="noopener">VA — Foreign Medical Program</a></li>
+  </ul>
+  <h3>Destination-country and verification sources</h3>
+  <ul>
+    <li>Spain: BOE / Real Decreto 126/2026 (2026 SMI €1,221); Organic Law 1/2025 (Golden Visa abolition); 2026 IPREM guidance (€600/mo); Spanish immigration-law practitioner guides (2026)</li>
+    <li>Thailand: Revenue Department Por. 161/2566 and 162/2566; Forvis Mazars, Nishimura &amp; Asahi, HLB Thailand on the pending remittance exemption; Thailand BOI for LTR criteria</li>
+    <li>Philippines: Philippine Retirement Authority revised SRRV guidelines (effective Sep 1, 2025); Chambers &amp; Partners summary; Bureau of Immigration</li>
+    <li>Renunciation fee: Federal Register final rule; CNN, BDO, Democrats Abroad coverage (Mar 2026)</li>
+    <li>Cost of living: Numbeo city snapshots (Apr–Jun 2026) — directional only</li>
+    <li>Brokerage policies and community patterns: recurring reports across r/expats, r/USExpatTaxes, r/ExpatFIRE, r/GoingToSpain, r/Thailand, r/Philippines, and expat-practitioner publications (2025–2026)</li>
+  </ul>
+  <div class="callout warn"><div class="c-label">Disclaimer</div><p>This site is educational and general. It is not legal, tax, immigration, investment, or medical advice, and no figure here substitutes for the primary source or a qualified cross-border professional on the day you act. Rules referenced here changed repeatedly during 2024–2026 and will change again.</p></div>
+</section>
+
+<footer>
+  <p class="f-mono">DOC AAM-2026-01 · The American Abroad · Compiled and fact-checked June 10, 2026</p>
+  <p>Built as a single static HTML file for GitHub Pages. Checklist state lives only in your browser's localStorage. No analytics, no tracking, no cookies.</p>
+</footer>
+
+</div><!-- /.page -->
+</main>
+</div><!-- /.shell -->
+
+<script>
+(function(){
+  "use strict";
+  /* ---------- theme ---------- */
+  var root=document.documentElement, tBtn=document.getElementById("themeToggle");
+  var saved=null; try{saved=localStorage.getItem("aam-theme")}catch(e){}
+  if(saved==="dark"||(!saved&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)){
+    root.setAttribute("data-theme","dark"); tBtn.textContent="Light";
+  }
+  tBtn.addEventListener("click",function(){
+    var dark=root.getAttribute("data-theme")==="dark";
+    if(dark){root.removeAttribute("data-theme");tBtn.textContent="Dark";}
+    else{root.setAttribute("data-theme","dark");tBtn.textContent="Light";}
+    try{localStorage.setItem("aam-theme",dark?"light":"dark")}catch(e){}
+  });
+  /* ---------- mobile nav ---------- */
+  var toc=document.getElementById("toc"), nBtn=document.getElementById("navToggle");
+  nBtn.addEventListener("click",function(){
+    var open=toc.classList.toggle("open");
+    nBtn.setAttribute("aria-expanded",open?"true":"false");
+  });
+  toc.addEventListener("click",function(e){
+    if(e.target.closest("a")){toc.classList.remove("open");nBtn.setAttribute("aria-expanded","false");}
+  });
+  /* ---------- toc filter ---------- */
+  var filter=document.getElementById("tocFilter"), links=toc.querySelectorAll("a");
+  filter.addEventListener("input",function(){
+    var q=filter.value.trim().toLowerCase();
+    links.forEach(function(a){a.style.display=(!q||a.textContent.toLowerCase().indexOf(q)>-1)?"":"none";});
+  });
+  /* ---------- active section highlight ---------- */
+  var sections=document.querySelectorAll("section.part[id]");
+  if("IntersectionObserver" in window){
+    var map={}; links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){a.classList.remove("active")});
+          var a=map[en.target.id]; if(a)a.classList.add("active");
+        }
+      });
+    },{rootMargin:"-15% 0px -75% 0px"});
+    sections.forEach(function(s){io.observe(s)});
+  }
+  /* ---------- persistent checklists ---------- */
+  var store={};
+  try{store=JSON.parse(localStorage.getItem("aam-checks")||"{}")}catch(e){store={}}
+  function save(){try{localStorage.setItem("aam-checks",JSON.stringify(store))}catch(e){}}
+  document.querySelectorAll(".checklist").forEach(function(list){
+    var boxes=list.querySelectorAll('input[type="checkbox"]'), count=list.querySelector(".cl-count");
+    function update(){
+      var done=0; boxes.forEach(function(b){if(b.checked)done++});
+      if(count)count.textContent=done+" / "+boxes.length;
+    }
+    boxes.forEach(function(b){
+      var k=b.getAttribute("data-k");
+      if(store[k])b.checked=true;
+      b.addEventListener("change",function(){
+        if(b.checked)store[k]=1; else delete store[k];
+        save(); update();
+      });
+    });
+    update();
+  });
+})();
+</script>
+</body>
+</html>
